@@ -38,3 +38,25 @@ Pastikan **JDK (Java Development Kit)** sudah terpasang di perangkat kamu. Karen
    ```bash
    git clone [https://github.com/Liandani/Mini_Game.git](https://github.com/Liandani/Mini_Game.git)
    cd Mini_Game
+mkdir -p game
+cp Main.java Character.java Scene.java Story.java game/
+javac game/*.java
+
+java game.Main
+
+Cara Bermain
+Masukkan nama karakter saat permainan dimulai.
+
+Pada setiap scene, ketik A, B, atau C untuk menentukan langkahmu.
+
+Ketik INFO kapan saja di prompt pilihan untuk memeriksa kondisi karakter saat ini.
+
+Setelah petualangan berakhir, ketik Y untuk bermain lagi atau N untuk keluar.
+
+
+---
+
+### Catatan Kecil dari Hasil Baca Kode
+* Di repositori saat ini, seluruh file `.java` (`Character.java`, `Main.java`, `Scene.java`, `Story.java`) berada langsung di *root* repositori dengan deklarasi `package game;`. Kalau kamu merapikannya ke dalam folder `game/` saat menjalankan di lokal, perintah `javac game/*.java` dan `java game.Main` di atas langsung berjalan mulus.
+
+<FollowUp label="Mau sekalian dibantu rapikan struktur folder game/ atau perbaiki bug kecil di Story.java?" query="Rapikan struktur folder package game di repositori Mini_Game ini dan periksa potensi bug di Story.java."/>
